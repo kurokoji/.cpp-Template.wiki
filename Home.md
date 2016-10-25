@@ -2,7 +2,7 @@
 
 `template` ディレクトリにある`template.cpp` の解説をします．([これ](https://github.com/kurokoji/.cpp-Template/blob/master/template/template.cpp))   
 C++をやったことのない人は予め[これ](http://www.slideshare.net/natrium11321/c-15437810)を見て問題を解いてみましょう．  
-またこのページは競プロだけでなくC++の勉強にも多少なると思います．
+またこのページは競プロだけでなくC++の勉強にも多少なると思います．(ぼくは初心者なので間違い等あれば指摘お願いします)
 
 ## 目次
 
