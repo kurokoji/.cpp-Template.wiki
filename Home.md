@@ -155,7 +155,7 @@ for (int i = 0; i < n; ++i) {
 
 のような典型的なミスを未然に防ぐことが出来ます．
 
-`#define REP(i, n) for (int i = 0; i < (n); ++i)`
+`#define REP(i, n) for (int i = 0; i < (n); ++i)`  
 `#define REPS(i, n) for (int i = (a); i < (n); ++i)`
 
 
